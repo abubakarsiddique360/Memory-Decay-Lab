@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: Memory-Decay-Lab
+message: If you use this measurement, cite it as below.
+type: software
+authors:
+  - family-names: Siddique
+    given-names: Abu Bakar
+year: 2026
+version: 0.1.0
+license: MIT
+abstract: >-
+  Measures whether deliberately forgetting makes a memory store more accurate, and
+  how the optimal decay rate tracks domain churn. Accuracy is an inverted U in the
+  decay rate with an interior optimum at every churn level, the optimum rises with
+  churn, and the effect survives a matched retrieved-token budget.
+repository-code: https://github.com/abubakarsiddique360/Memory-Decay-Lab
+keywords:
+  - memory
+  - retrieval
+  - staleness
+  - decay
